@@ -131,9 +131,10 @@ As regras de segurança e os índices do Firestore não fazem parte deste reposi
 
 ## Autoria
 
-Desenvolvido por **Lechandro** ([@Lechandro-Developer](https://github.com/Lechandro-Developer)), principal autor do projeto, com participação em todo o app, das telas e regras de negócio à integração com o Firebase.
+Projeto criado e desenvolvido em conjunto, com a mesma importância, por:
 
-Com a colaboração de **Roger Bocianoski**.
+- **Lechandro** ([@Lechandro-Developer](https://github.com/Lechandro-Developer))
+- **Roger Bocianoski**
 
 ---
 
