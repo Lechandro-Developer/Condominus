@@ -134,7 +134,7 @@ As regras de segurança e os índices do Firestore não fazem parte deste reposi
 Projeto criado e desenvolvido em conjunto, com a mesma importância, por:
 
 - **Lechandro** ([@Lechandro-Developer](https://github.com/Lechandro-Developer))
-- **Roger Bocianoski**
+- **Roger Bocianoski** ([@bocianosk](https://github.com/bocianosk))
 
 ---
 
