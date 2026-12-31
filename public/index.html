@@ -1,0 +1,1175 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Condôminus — Gestão premium para condomínios</title>
+    <link rel="icon" href="assets/logo_icon.png" type="image/x-icon" />
+    <meta
+      name="description"
+      content="Condôminus: gestão moderna para condomínios. Acesso para síndico, morador e porteiro. Use no celular e no navegador."
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top nav-glass">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+          <img
+            src="assets/logo_condominus.png"
+            alt="Condôminus"
+            class="brand-icon"
+          />
+          <div class="brand-text-wrapper">
+            <div class="brand-title">Condôminus</div>
+            <div class="brand-subtitle">Gestão de condomínios</div>
+          </div>
+        </a>
+
+        <button
+          class="navbar-toggler nav-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-controls="navDrawer"
+          aria-expanded="false"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="nav-overlay" id="navOverlay" hidden></div>
+
+        <aside class="nav-drawer" id="navDrawer" aria-hidden="true">
+          <div class="nav-drawer__head">
+            <div class="d-flex align-items-center gap-2">
+              <img
+                src="assets/logo_condominus.png"
+                class="nav-drawer__logo"
+                alt="Condôminus"
+              />
+              <div class="nav-drawer__brand">Condôminus</div>
+            </div>
+
+            <button
+              class="nav-drawer__close"
+              type="button"
+              aria-label="Fechar menu"
+            >
+              <i class="bi bi-x-lg"></i>
+            </button>
+          </div>
+
+          <nav class="nav-drawer__nav">
+            <a class="nav-drawer__link" href="#recursos">Recursos</a>
+            <a class="nav-drawer__link" href="#perfis">Perfis</a>
+            <a class="nav-drawer__link" href="#prints">Telas</a>
+            <a class="nav-drawer__link" href="#planos">Planos</a>
+            <a class="nav-drawer__link" href="#faq">FAQ</a>
+            <a class="nav-drawer__link" href="#baixe">Download</a>
+
+            <div class="nav-drawer__actions">
+              <a
+                class="btn btn-primary w-100"
+                href="https://adm.condominus.app.br/login"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Acessar conta <i class="bi bi-arrow-up-right ms-1"></i>
+              </a>
+            </div>
+          </nav>
+        </aside>
+
+        <div class="collapse navbar-collapse d-none d-lg-flex" id="nav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link" href="#recursos">Recursos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#perfis">Perfis</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#prints">Telas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#planos">Planos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#faq">FAQ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#baixe">Download</a>
+            </li>
+
+            <li class="nav-item ms-lg-2">
+              <a
+                class="btn btn-primary btn-sm px-3"
+                href="https://adm.condominus.app.br/login"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Acessar conta <i class="bi bi-arrow-up-right ms-1"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header id="top" class="hero pt-5">
+      <div class="container py-5">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <div class="hero-badge mb-3">
+              <i class="bi bi-shield-check me-2"></i>
+              Síndico • Morador • Porteiro
+            </div>
+
+            <h1 class="fw-bold lh-sm text-white mb-3">
+              Sistema de gestão de condomínio
+              <span class="hero-grad">de forma simples e organizada</span>.
+            </h1>
+
+            <p class="lead text-white-50 mb-4">
+              Centralize avisos, reservas, visitantes, manutenções e relatórios
+              em um só lugar. Use no celular e também no navegador com o portal
+              web.
+            </p>
+
+            <div class="d-flex flex-wrap gap-2 buttons-row">
+              <a
+                href="https://wa.me/5551936190122?text=Oi!%20Quero%20conhecer%20o%20Cond%C3%B4minus."
+                target="_blank"
+                class="btn btn-primary d-inline-flex align-items-center gap-2"
+                rel="noreferrer"
+              >
+                <i class="bi bi-whatsapp"></i> Entre em contato
+                <i class="bi bi-arrow-up-right ms-2"></i>
+              </a>
+
+              <a class="btn btn-outline-light btn-lg px-4" href="#prints">
+                Ver telas <i class="bi bi-images ms-2"></i>
+              </a>
+            </div>
+
+            <div class="row g-3 mt-4">
+              <div class="col-4">
+                <div class="stat">
+                  <div class="stat__num">3</div>
+                  <div class="stat__label">Perfis</div>
+                </div>
+              </div>
+
+              <div class="col-4">
+                <div class="stat">
+                  <div class="stat__num">+10</div>
+                  <div class="stat__label">Módulos</div>
+                </div>
+              </div>
+
+              <div class="col-4">
+                <div class="stat">
+                  <div class="stat__num">PDF</div>
+                  <div class="stat__label">Relatórios</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-devices">
+              <div class="web-stage">
+                <div class="web-browser">
+                  <div class="web-bar">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+
+                  <img
+                    src="assets/web_home.png"
+                    alt="Portal web Condominus"
+                    class="web-img"
+                  />
+                </div>
+              </div>
+
+              <div class="phone-stage phone-front">
+                <div class="phone-glow"></div>
+
+                <div class="iphone">
+                  <div class="iphone__inner">
+                    <div class="iphone__notch"></div>
+
+                    <div class="iphone__screen">
+                      <img
+                        src="assets/home.png"
+                        class="iphone__img"
+                        alt="App Condominus"
+                      />
+                    </div>
+
+                    <div class="iphone__home"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-divider"></div>
+    </header>
+
+    <section id="recursos" class="section section--light">
+      <div class="container">
+        <div class="row align-items-end g-3 mb-4">
+          <div class="col-lg-8">
+            <h2 class="fw-bold mb-2">
+              Tudo no lugar. Menos ruído, mais controle.
+            </h2>
+            <p class="text-secondary mb-0">
+              Interface premium e fluxo rápido para resolver o dia a dia do
+              condomínio.
+            </p>
+          </div>
+
+          <div class="col-lg-4 text-lg-end">
+            <a
+              class="btn btn-outline-primary"
+              href="https://adm.condominus.app.br/login"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Abrir portal <i class="bi bi-box-arrow-up-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-md-6 col-xl-4">
+            <div class="feature h-100">
+              <div class="feature__icon"><i class="bi bi-bell"></i></div>
+              <h5 class="fw-bold">Avisos e notificações</h5>
+              <p class="text-secondary mb-0">
+                Comunique com clareza e mantenha todos atualizados.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-4">
+            <div class="feature h-100">
+              <div class="feature__icon">
+                <i class="bi bi-calendar2-week"></i>
+              </div>
+              <h5 class="fw-bold">Reservas e recursos</h5>
+              <p class="text-secondary mb-0">
+                Regras por período, valores e organização de uso.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-4">
+            <div class="feature h-100">
+              <div class="feature__icon">
+                <i class="bi bi-qr-code-scan"></i>
+              </div>
+              <h5 class="fw-bold">Visitantes</h5>
+              <p class="text-secondary mb-0">
+                Controle de acesso com histórico e praticidade.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-4">
+            <div class="feature h-100">
+              <div class="feature__icon">
+                <i class="bi bi-wrench-adjustable"></i>
+              </div>
+              <h5 class="fw-bold">Manutenções preventivas e corretivas</h5>
+              <p class="text-secondary mb-0">
+                Acompanhe demandas por status, prioridade e tipo.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-4">
+            <div class="feature h-100">
+              <div class="feature__icon"><i class="bi bi-box-seam"></i></div>
+              <h5 class="fw-bold">Correspondências</h5>
+              <p class="text-secondary mb-0">
+                Registro e entrega com rastreabilidade.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-4">
+            <div class="feature h-100">
+              <div class="feature__icon">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+              <h5 class="fw-bold">Relatórios (PDF)</h5>
+              <p class="text-secondary mb-0">
+                Métricas e exportação para prestação de contas.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="modules mt-4">
+          <div class="modules__title">
+            <i class="bi bi-grid-3x3-gap me-2"></i> Módulos
+          </div>
+
+          <div class="modules__badges">
+            <span class="badge rounded-pill text-bg-light border">Avisos</span>
+            <span class="badge rounded-pill text-bg-light border"
+              >Enquetes</span
+            >
+            <span class="badge rounded-pill text-bg-light border"
+              >Assembleias</span
+            >
+            <span class="badge rounded-pill text-bg-light border"
+              >Manutenções</span
+            >
+            <span class="badge rounded-pill text-bg-light border"
+              >Reservas</span
+            >
+            <span class="badge rounded-pill text-bg-light border"
+              >Visitantes</span
+            >
+            <span class="badge rounded-pill text-bg-light border"
+              >Correspondências</span
+            >
+            <span class="badge rounded-pill text-bg-light border"
+              >Achados e Perdidos</span
+            >
+            <span class="badge rounded-pill text-bg-light border"
+              >Documentos</span
+            >
+            <span class="badge rounded-pill text-bg-light border">Chat</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="perfis" class="section section--dark">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-lg-8">
+            <h2 class="fw-bold mb-2">
+              Perfis separados. Segurança por padrão.
+            </h2>
+            <p class="text-secondary mb-0">
+              Cada usuário vê apenas o necessário: mais organização e mais
+              confiança.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="profile h-100">
+              <div class="profile__icon"><i class="bi bi-award"></i></div>
+              <h5 class="fw-bold">Síndico</h5>
+              <p class="text-secondary mb-0">
+                Gestão completa: relatórios, módulos, configurações e controle
+                do condomínio.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="profile h-100">
+              <div class="profile__icon"><i class="bi bi-house-heart"></i></div>
+              <h5 class="fw-bold">Morador</h5>
+              <p class="text-secondary mb-0">
+                Avisos, enquetes, reservas e acesso às informações com
+                praticidade.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="profile h-100">
+              <div class="profile__icon"><i class="bi bi-shield-lock"></i></div>
+              <h5 class="fw-bold">Porteiro</h5>
+              <p class="text-secondary mb-0">
+                Rotina de portaria: visitantes e correspondências com histórico
+                e organização.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prints" class="section section--light">
+      <div class="container">
+        <div class="row align-items-end g-3 mb-4">
+          <div class="col-lg-8">
+            <h2 class="fw-bold mb-2">Telas do app</h2>
+            <p class="text-secondary mb-0">
+              Disponível para o Síndico e Morador.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-sm-6 col-lg-3">
+            <button
+              type="button"
+              class="shot-card"
+              data-bs-toggle="modal"
+              data-bs-target="#shotModal"
+              data-shot="assets/home.png"
+              data-title="Home / Dashboard"
+            >
+              <div class="shot-frame">
+                <img
+                  src="assets/home.png"
+                  class="shot-img"
+                  alt="Home do app"
+                  loading="lazy"
+                />
+              </div>
+              <div class="shot-meta">
+                <div class="fw-bold">Home</div>
+                <div class="text-secondary small">
+                  Visão geral e ações rápidas
+                </div>
+              </div>
+            </button>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <button
+              type="button"
+              class="shot-card"
+              data-bs-toggle="modal"
+              data-bs-target="#shotModal"
+              data-shot="assets/reservas.png"
+              data-title="Reservas"
+            >
+              <div class="shot-frame">
+                <img
+                  src="assets/reservas.png"
+                  class="shot-img"
+                  alt="Reservas"
+                  loading="lazy"
+                />
+              </div>
+              <div class="shot-meta">
+                <div class="fw-bold">Reservas</div>
+                <div class="text-secondary small">Recursos e períodos</div>
+              </div>
+            </button>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <button
+              type="button"
+              class="shot-card"
+              data-bs-toggle="modal"
+              data-bs-target="#shotModal"
+              data-shot="assets/visitantes.png"
+              data-title="Visitantes"
+            >
+              <div class="shot-frame">
+                <img
+                  src="assets/visitantes.png"
+                  class="shot-img"
+                  alt="Visitantes"
+                  loading="lazy"
+                />
+              </div>
+              <div class="shot-meta">
+                <div class="fw-bold">Visitantes</div>
+                <div class="text-secondary small">Controle de acesso</div>
+              </div>
+            </button>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <button
+              type="button"
+              class="shot-card"
+              data-bs-toggle="modal"
+              data-bs-target="#shotModal"
+              data-shot="assets/relatorios.png"
+              data-title="Relatórios"
+            >
+              <div class="shot-frame">
+                <img
+                  src="assets/relatorios.png"
+                  class="shot-img"
+                  alt="Relatórios"
+                />
+              </div>
+              <div class="shot-meta">
+                <div class="fw-bold">Relatórios</div>
+                <div class="text-secondary small">PDF e métricas</div>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-5 mb-4">
+          <h2 class="fw-bold">Portal Web</h2>
+          <p class="text-secondary mb-0">
+            Acesse o condomínio também pelo navegador. Disponível para o
+            Síndico.
+          </p>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-md-6">
+            <button
+              type="button"
+              class="shot-card"
+              data-bs-toggle="modal"
+              data-bs-target="#shotModal"
+              data-shot="assets/web_home.png"
+              data-title="Portal Web - Dashboard"
+              data-type="web"
+              aria-label="Ver tela: Portal Web - Dashboard"
+            >
+              <div class="web-shot">
+                <img
+                  src="assets/web_home.png"
+                  alt="Dashboard Web"
+                  loading="lazy"
+                />
+              </div>
+            </button>
+          </div>
+
+          <div class="col-md-6">
+            <button
+              type="button"
+              class="shot-card"
+              data-bs-toggle="modal"
+              data-bs-target="#shotModal"
+              data-shot="assets/web_2.png"
+              data-title="Portal Web - Dashboard"
+              data-type="web"
+              aria-label="Ver tela: Portal Web - Reservas"
+            >
+              <div class="web-shot">
+                <img src="assets/web_2.png" alt="Reservas Web" loading="lazy" />
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <a
+            class="btn btn-primary btn-lg px-4"
+            href="https://adm.condominus.app.br/login"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Abrir o portal agora <i class="bi bi-arrow-up-right ms-2"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="planos" class="section section--light pricing-section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold mb-2">Planos para o seu condomínio</h2>
+          <p class="text-secondary mb-0">
+            Comece simples ou tenha controle total. O Condôminus cresce junto
+            com o seu condomínio.
+          </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <!-- MENSAL -->
+          <div class="col-lg-4">
+            <div class="pricing-card h-100">
+              <div class="pricing-card__top">
+                <div class="pricing-card__label">Plano Mensal</div>
+                <h3 class="pricing-card__title">Essencial</h3>
+                <p class="pricing-card__desc">
+                  Ideal para organizar o básico do condomínio com praticidade.
+                </p>
+              </div>
+
+              <div class="pricing-card__price">
+                <span class="pricing-card__currency">R$</span>
+                <span class="pricing-card__value">99</span>
+                <span class="pricing-card__period">/mês</span>
+              </div>
+
+              <ul class="pricing-list">
+                <li>
+                  <i class="bi bi-check-circle-fill"></i> Avisos e notificações
+                </li>
+                <li><i class="bi bi-check-circle-fill"></i> Reservas</li>
+                <li><i class="bi bi-check-circle-fill"></i> Manutenções</li>
+                <li>
+                  <i class="bi bi-check-circle-fill"></i> Correspondências
+                </li>
+                <li>
+                  <i class="bi bi-check-circle-fill"></i> Chat com os moradores
+                </li>
+                <li>
+                  <i class="bi bi-check-circle-fill"></i> App + Portal Web
+                </li>
+              </ul>
+
+              <a
+                href="https://wa.me/5551936190122?text=Quero%20o%20plano%20mensal"
+                target="_blank"
+                class="btn btn-outline-primary w-100 mt-3"
+              >
+                Começar agora
+              </a>
+            </div>
+          </div>
+
+          <!-- ANUAL -->
+          <div class="col-lg-4">
+            <div class="pricing-card pricing-card--featured h-100">
+              <div class="pricing-badge">Mais escolhido</div>
+
+              <div class="pricing-card__top">
+                <div class="pricing-card__label">Plano Anual</div>
+                <h3 class="pricing-card__title">Profissional</h3>
+                <p class="pricing-card__desc">
+                  Para condomínios que querem controle completo e mais
+                  eficiência.
+                </p>
+              </div>
+
+              <div class="pricing-card__old-price">R$ 149/mês</div>
+
+              <div class="pricing-card__price">
+                <span class="pricing-card__currency">R$</span>
+                <span class="pricing-card__value">119</span>
+                <span class="pricing-card__period">/mês</span>
+              </div>
+
+              <div class="pricing-card__annual">
+                Economize <strong>2 meses</strong> no plano anual
+              </div>
+
+              <ul class="pricing-list">
+                <li>
+                  <i class="bi bi-check-circle-fill"></i> Tudo do Essencial
+                </li>
+                <li><i class="bi bi-check-circle-fill"></i> Visitantes</li>
+                <li><i class="bi bi-check-circle-fill"></i> Enquetes</li>
+                <li><i class="bi bi-check-circle-fill"></i> Assembleias</li>
+                <li><i class="bi bi-check-circle-fill"></i> Relatórios PDF</li>
+                <li>
+                  <i class="bi bi-check-circle-fill"></i> Suporte prioritário
+                </li>
+              </ul>
+
+              <a
+                href="https://wa.me/5551936190122?text=Quero%20o%20plano%20anual"
+                target="_blank"
+                class="btn btn-primary w-100 mt-3"
+              >
+                Escolher plano
+              </a>
+            </div>
+          </div>
+
+          <!-- PERSONALIZADO -->
+          <div class="col-lg-4">
+            <div class="pricing-card h-100">
+              <div class="pricing-card__top">
+                <div class="pricing-card__label">Sob medida</div>
+                <h3 class="pricing-card__title">Personalizado</h3>
+                <p class="pricing-card__desc">
+                  Para condomínios maiores ou com necessidades específicas.
+                </p>
+              </div>
+
+              <div class="pricing-card__custom">Valor sob consulta</div>
+
+              <ul class="pricing-list">
+                <li>
+                  <i class="bi bi-check-circle-fill"></i> Implantação completa
+                </li>
+                <li><i class="bi bi-check-circle-fill"></i> Treinamento</li>
+              </ul>
+
+              <a
+                href="https://wa.me/5551936190122?text=Quero%20plano%20personalizado"
+                target="_blank"
+                class="btn btn-outline-primary w-100 mt-3"
+              >
+                Falar com comercial
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- COMPARAÇÃO -->
+        <div class="pricing-compare mt-5">
+          <h4 class="fw-bold text-center mb-4">Comparação de recursos</h4>
+
+          <div class="table-responsive">
+            <table class="table pricing-table">
+              <thead>
+                <tr>
+                  <th>Recursos</th>
+                  <th>Essencial</th>
+                  <th>Profissional</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Avisos</td>
+                  <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                  <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                </tr>
+                <tr>
+                  <td>Reservas</td>
+                  <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                  <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                </tr>
+                <tr>
+                  <td>Manutenções</td>
+                  <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                  <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                </tr>
+                <tr>
+                  <td>Visitantes</td>
+                  <td><i class="bi bi-x-circle text-muted"></i></td>
+                  <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                </tr>
+
+                <tr>
+                  <td>Assembleias</td>
+                  <td><i class="bi bi-x-circle text-muted"></i></td>
+                  <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                </tr>
+                <tr>
+                  <td>Relatórios</td>
+                  <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                  <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                </tr>
+                <tr>
+                  <td>Suporte prioritário</td>
+                  <td><i class="bi bi-x-circle text-muted"></i></td>
+                  <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <p class="text-center text-secondary mt-4 small">
+          * Valores podem variar conforme número de unidades e módulos
+          contratados.
+        </p>
+      </div>
+    </section>
+
+    <section id="faq" class="section section--dark">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-lg-8">
+            <h2 class="fw-bold mb-2">FAQ</h2>
+            <p class="text-secondary mb-0">Dúvidas rápidas antes de testar.</p>
+          </div>
+        </div>
+
+        <div class="accordion" id="faqAcc">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#q1"
+              >
+                Preciso instalar algo?
+              </button>
+            </h2>
+            <div
+              id="q1"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#faqAcc"
+            >
+              <div class="accordion-body">
+                Não. Você pode acessar pelo navegador (Web) e também baixar o
+                app no seu celular.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#q2"
+              >
+                Como funciona o acesso por perfil?
+              </button>
+            </h2>
+            <div
+              id="q2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAcc"
+            >
+              <div class="accordion-body">
+                Síndico, morador e porteiro possuem permissões diferentes para
+                manter segurança e organização.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#q3"
+              >
+                Posso testar antes?
+              </button>
+            </h2>
+            <div
+              id="q3"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAcc"
+            >
+              <div class="accordion-body">
+                Sim. Você pode nos chamar agora pelo whatsapp ou e-mail para
+                disponibilizarmos uma demonstração.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="baixe" class="section download-clean is-light">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-2 download-title">Baixe o app</h2>
+        <p class="text-secondary mb-0">
+          Tenha acesso rápido e notificações no celular.
+        </p>
+
+        <div class="store-badges">
+          <a
+            class="store-badge store-badge--soon"
+            href="#"
+            aria-disabled="true"
+            title="Em breve na App Store"
+            onclick="return false;"
+          >
+            <i class="bi bi-apple"></i>
+            <span>
+              <small>Disponível na</small>
+              <strong>App Store</strong>
+            </span>
+          </a>
+
+          <a
+            class="store-badge"
+            href="https://play.google.com/store/apps/details?id=com.condomin.projeto_condomin&pcampaignid=web_share"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <i class="bi bi-android2"></i>
+            <span>
+              <small>Disponível na</small>
+              <strong>Play Store</strong>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer mt-0">
+      <div class="container py-5">
+        <div class="row g-4 align-items-start">
+          <!-- LOGO / DESCRIÇÃO -->
+          <div class="col-lg-4">
+            <a
+              class="footer-brand d-inline-flex align-items-center gap-3 mb-3"
+              href="#top"
+            >
+              <img
+                src="assets/logo_condominus.png"
+                alt="Condôminus"
+                class="footer-logo"
+              />
+              <span class="footer-brand__name">Condôminus</span>
+            </a>
+
+            <div class="footer-social mb-3">
+              <a
+                class="footer-social__btn"
+                href="https://www.facebook.com/profile.php?id=61574322917974"
+                target="_blank"
+              >
+                <i class="bi bi-facebook"></i>
+              </a>
+
+              <a
+                class="footer-social__btn"
+                href="https://www.instagram.com/condominus.br/"
+                target="_blank"
+              >
+                <i class="bi bi-instagram"></i>
+              </a>
+
+              <a
+                class="footer-social__btn"
+                href="https://www.youtube.com/@Cond%C3%B4minus-app/videos"
+                target="_blank"
+              >
+                <i class="bi bi-youtube"></i>
+              </a>
+
+              <a
+                class="footer-social__btn"
+                href="https://www.linkedin.com/in/condominus-gestão-de-condomínios-8a90aa404"
+                target="_blank"
+              >
+                <i class="bi bi-linkedin"></i>
+              </a>
+            </div>
+
+            <p class="footer-text mb-3">
+              Descubra nosso sistema inteligente para gestão de condomínios e
+              ganhe economia e praticidade. Simplifique sua gestão através do
+              app e do portal web.
+            </p>
+          </div>
+
+          <!-- SISTEMA -->
+          <div class="col-6 col-lg-2">
+            <div class="footer-col__title">Sistema</div>
+            <ul class="footer-links">
+              <li>
+                <a href="https://adm.condominus.app.br/login" target="_blank">
+                  Acessar portal
+                </a>
+              </li>
+              <li><a href="#recursos">Recursos</a></li>
+              <li><a href="#perfis">Perfis</a></li>
+              <li>
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.condomin.projeto_condomin"
+                  target="_blank"
+                >
+                  Baixar o app
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PRIVACIDADE -->
+          <div class="col-6 col-lg-2">
+            <div class="footer-col__title">Privacidade</div>
+            <ul class="footer-links">
+              <li>
+                <a
+                  href="https://condominus-f09cf.web.app/landing/public/privacy.html"
+                  target="_blank"
+                >
+                  Política de privacidade
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- CONTATO -->
+          <div class="col-6 col-lg-4">
+            <div class="footer-col__title">Contato</div>
+            <ul class="footer-links">
+              <li class="d-flex align-items-center gap-2">
+                <i class="bi bi-envelope"></i>
+                <a href="mailto:lechandro@condominus.app">
+                  lechandro@condominus.app
+                </a>
+              </li>
+
+              <li class="d-flex align-items-center gap-2">
+                <i class="bi bi-envelope-fill"></i>
+                <a href="mailto:roger@condominus.app">roger@condominus.app</a>
+              </li>
+
+              <li class="d-flex align-items-center gap-2">
+                <i class="bi bi-whatsapp"></i>
+                <a href="https://wa.me/5551936190122" target="_blank">
+                  (51) 93619-0122
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom mt-4 pt-4">
+          <div class="footer-bottom__line"></div>
+          <div class="footer-bottom__copy">
+            © <span id="year"></span> Condôminus. Todos os direitos reservados.
+            <br />
+            CNPJ: 62.569.915/0001-70
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MODAL (colar aqui) -->
+    <div class="modal fade" id="shotModal" tabindex="-1">
+      <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content modal-premium">
+          <div class="modal-header">
+            <h5 class="modal-title" id="shotTitle">Tela</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+
+          <div class="modal-body modal-shot-wrap">
+            <img id="shotImg" class="modal-shot-img" src="" alt="Tela" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      const yearEl = document.getElementById("year");
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      const shotModal = document.getElementById("shotModal");
+
+      if (shotModal) {
+        shotModal.addEventListener("show.bs.modal", function (event) {
+          const button = event.relatedTarget;
+          if (!button) return;
+
+          const src = button.getAttribute("data-shot");
+          const title = button.getAttribute("data-title") || "Tela";
+          const type = button.getAttribute("data-type");
+
+          const img = document.getElementById("shotImg");
+          const ttl = document.getElementById("shotTitle");
+
+          if (img) {
+            img.src = src;
+
+            // 🔥 limpa sempre antes
+            img.classList.remove("modal-shot-web");
+
+            if (type === "web") {
+              img.classList.add("modal-shot-web");
+            }
+          }
+
+          if (ttl) ttl.textContent = title;
+        });
+      }
+
+      const toggleBtn = document.querySelector(".nav-toggle");
+      const drawer = document.getElementById("navDrawer");
+      const overlay = document.getElementById("navOverlay");
+      const closeBtn = document.querySelector(".nav-drawer__close");
+
+      function openNav() {
+        drawer.classList.add("is-open");
+        overlay.hidden = false;
+        document.body.classList.add("nav-open");
+        toggleBtn?.setAttribute("aria-expanded", "true");
+        drawer?.setAttribute("aria-hidden", "false");
+      }
+
+      function closeNav() {
+        drawer.classList.remove("is-open");
+        overlay.hidden = true;
+        document.body.classList.remove("nav-open");
+        toggleBtn?.setAttribute("aria-expanded", "false");
+        drawer?.setAttribute("aria-hidden", "true");
+      }
+
+      toggleBtn?.addEventListener("click", () => {
+        drawer.classList.contains("is-open") ? closeNav() : openNav();
+      });
+
+      closeBtn?.addEventListener("click", closeNav);
+      overlay?.addEventListener("click", closeNav);
+
+      // Fechar drawer com Esc
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeNav();
+      });
+
+      drawer?.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", closeNav);
+      });
+
+      // Scroll spy — destaca o link ativo na navbar
+      const sections = document.querySelectorAll("section[id], header[id]");
+      const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              navLinks.forEach((link) => {
+                link.classList.toggle(
+                  "nav-link--active",
+                  link.getAttribute("href") === "#" + entry.target.id,
+                );
+              });
+            }
+          });
+        },
+        { rootMargin: "-30% 0px -60% 0px" },
+      );
+
+      sections.forEach((s) => observer.observe(s));
+    </script>
+
+    <!-- Modal de prints — fora das sections para o Bootstrap funcionar corretamente -->
+    <div class="modal fade" id="shotModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content modal-premium">
+          <div class="modal-header">
+            <h5 class="modal-title fw-bold" id="shotTitle">Tela</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Fechar"
+            ></button>
+          </div>
+          <div class="modal-body modal-shot-wrap">
+            <img id="shotImg" class="modal-shot-img" alt="Print ampliado" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
